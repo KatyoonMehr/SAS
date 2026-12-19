@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-19T12:05:24.129826Z",
+  "_captured_run_id": "r_618360f9ab1c424799897a28d29a9640",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: There were 30 observations read from the data set WORK.GRAIN_PRODUCTION.",
+    "NOTE: PROCEDURE FORMAT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

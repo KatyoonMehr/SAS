@@ -1,0 +1,251 @@
+                                                                                 12:05 Saturday, December 19, 2026     1
+
+                                               Obs    Strain    Nitrogen
+
+                                                 1    3DOK1       19.4
+                                                 2    3DOK1       32.6
+                                                 3    3DOK1       27.0
+                                                 4    3DOK1       32.1
+                                                 5    3DOK1       33.0
+                                                 6    3DOK5       17.7
+                                                 7    3DOK5       24.8
+                                                 8    3DOK5       27.9
+                                                 9    3DOK5       25.2
+                                                10    3DOK5       24.3
+                                                11    3DOK4       17.0
+                                                12    3DOK4       19.4
+                                                13    3DOK4        9.1
+                                                14    3DOK4       11.9
+                                                15    3DOK4       15.8
+                                                16    3DOK7       20.7
+                                                17    3DOK7       21.0
+                                                18    3DOK7       20.5
+                                                19    3DOK7       18.8
+                                                20    3DOK7       18.6
+                                                21    3DOK13      14.3
+                                                22    3DOK13      14.4
+                                                23    3DOK13      11.8
+                                                24    3DOK13      11.6
+                                                25    3DOK13      14.2
+                                                26    COMPOS      17.3
+                                                27    COMPOS      19.4
+                                                28    COMPOS      19.1
+                                                29    COMPOS      16.9
+                                                30    COMPOS      20.8
+
+                                                                                 12:05 Saturday, December 19, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                 
+
+                               Class       Levels  Values                               
+                               --------  --------  -------------------------------------
+                               Strain           6  3DOK1 3DOK13 3DOK4 3DOK5 3DOK7 COMPOS
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                              Dependent Variable: Nitrogen
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Strain                   5        847.0467        169.4093      14.37     <.0001
+                    Error                   24        282.9280         11.7887
+                    Corrected Total         29       1129.9747
+
+                                   R-Square: 0.7496  Root MSE: 3.4335  Mean: 19.8867
+
+
+                                                                                 12:05 Saturday, December 19, 2026     3
+
+
+                                                  The ANOVA Procedure
+
+                                   Tukey's Studentized Range (HSD) Test for Nitrogen
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       24
+                                Error Mean Square                              11.788667
+                                Critical Value of Studentized Range            4.37265
+                                Minimum Significant Difference                 6.7142
+
+                              Means with the same letter are not significantly different.
+
+                                       Tukey Grouping         Mean      N  Strain
+
+                                              A      28.8200      5  3DOK1
+                                              A
+                                            B A      23.9800      5  3DOK5
+                                            B
+                                            B C      19.9200      5  3DOK7
+                                            B C
+                                            B C      18.7000      5  COMPOS
+                                              C
+                                              C      14.6400      5  3DOK4
+                                              C
+                                              C      13.2600      5  3DOK13
+
+
+                                                                                 12:05 Saturday, December 19, 2026     4
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                 
+
+                               Class       Levels  Values                               
+                               --------  --------  -------------------------------------
+                               Strain           6  3DOK1 3DOK13 3DOK4 3DOK5 3DOK7 COMPOS
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                              Dependent Variable: Nitrogen
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Strain                   5        847.0467        169.4093      14.37     <.0001
+                    Error                   24        282.9280         11.7887
+                    Corrected Total         29       1129.9747
+
+                                   R-Square: 0.7496  Root MSE: 3.4335  Mean: 19.8867
+
+
+                                                                                 12:05 Saturday, December 19, 2026     5
+
+                                      Obs    Block    Treatment    Yield    Worth
+
+                                       1       1          A         32.6     112
+                                       2       1          B         36.4     130
+                                       3       1          C         29.5     106
+                                       4       2          A         42.7     139
+                                       5       2          B         47.1     143
+                                       6       2          C         32.9     112
+                                       7       3          A         35.3     124
+                                       8       3          B         40.1     134
+                                       9       3          C         33.6     116
+
+                                                                                 12:05 Saturday, December 19, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                             Class        Levels  Values  
+                                             ---------  --------  --------
+                                             Block             3  1 2 3   
+                                             Treatment         3  A B C   
+
+                                         Number of Observations Read         9
+                                         Number of Observations Used         9
+
+                                               Dependent Variable: Yield
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Block                    2         98.1756         49.0878       7.79     0.0417
+                    Treatment                2        127.1022         63.5511      10.09     0.0274
+                    Error                    4         25.1911          6.2978
+                    Corrected Total          8        250.4689
+
+                                   R-Square: 0.8994  Root MSE: 2.5095  Mean: 36.6889
+
+
+                                               Dependent Variable: Worth
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Block                    2        354.6667        177.3333       4.71     0.0889
+                    Treatment                2        892.6667        446.3333      11.85     0.0209
+                    Error                    4        150.6667         37.6667
+                    Corrected Total          8       1398.0000
+
+                                   R-Square: 0.8922  Root MSE: 6.1373  Mean: 124.0000
+
+
+                                                                                 12:05 Saturday, December 19, 2026     7
+
+
+                                                  The ANOVA Procedure
+
+                                     Tukey's Studentized Range (HSD) Test for Yield
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       4
+                                Error Mean Square                              6.297778
+                                Critical Value of Studentized Range            5.04024
+                                Minimum Significant Difference                 7.3027
+
+                              Means with the same letter are not significantly different.
+
+                                     Tukey Grouping         Mean      N  Treatment
+
+                                                 A      41.2000      3  B
+                                                 A
+                                               B A      36.8667      3  A
+                                               B
+                                               B        32.0000      3  C
+
+
+                                     Tukey's Studentized Range (HSD) Test for Worth
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       4
+                                Error Mean Square                              37.666667
+                                Critical Value of Studentized Range            5.04024
+                                Minimum Significant Difference                 17.8595
+
+                              Means with the same letter are not significantly different.
+
+                                     Tukey Grouping         Mean      N  Treatment
+
+                                                 A     135.6667      3  B
+                                                 A
+                                               B A     125.0000      3  A
+                                               B
+                                               B       111.3333      3  C
+
+
+                                                                                 12:05 Saturday, December 19, 2026     8
+
+
+                                                  The ANOVA Procedure
+
+                                     Tukey's Studentized Range (HSD) Test for Yield
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       4
+                                Error Mean Square                              6.297778
+                                Critical Value of Studentized Range            5.04024
+                                Minimum Significant Difference                 7.3027
+
+                              Means with the same letter are not significantly different.
+
+                                       Tukey Grouping         Mean      N  Block
+
+                                                 A      40.9000      3  2
+                                                 A
+                                               B A      36.3333      3  3
+                                               B
+                                               B        32.8333      3  1
+
+
+                                     Tukey's Studentized Range (HSD) Test for Worth
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       4
+                                Error Mean Square                              37.666667
+                                Critical Value of Studentized Range            5.04024
+                                Minimum Significant Difference                 17.8595
+
+                              Means with the same letter are not significantly different.
+
+                                       Tukey Grouping         Mean      N  Block
+
+                                                A     131.3333      3  2
+                                                A
+                                                A     124.6667      3  3
+                                                A
+                                                A     116.0000      3  1
+
+

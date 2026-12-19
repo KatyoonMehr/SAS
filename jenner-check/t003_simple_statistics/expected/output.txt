@@ -1,0 +1,673 @@
+                                                   List of Customers             12:05 Saturday, December 19, 2026     1
+
+---------------------------------------------------- Gender=Female -----------------------------------------------------
+
+                                                                                              Number
+                                                                                                of
+                                                                               Approximate    People
+            Customer_     First                       Date of    Employment       Annual      in the
+     Obs    ID            Name        Last Name         Birth      Status         Income      family    Home Phone
+
+       1    CUST000003    Kati         Mehr        06/11/1978    Client            66000         4      6478308228
+       2    CUST000004    Jane         Ear         12/30/1988    Associate         50000         2      5642311444
+       3    CUST000006    Robert       Moeeini     10/30/1999    Associate        450000         3      4445556667
+       4    CUST000009    Maryam       Mani        03/22/1994    Associate        150900         2      5554324321
+       5    CUST000013    Katline      Wayne       12/11/1978    Client           166000         4      6478308228
+       6    CUST000014    Jane         Mallin      12/20/1998    Associate         50000         5      5642311444
+       7    CUST000018    Leanna       Massah      11/30/1999    Associate        450000         1      4445556667
+       8    CUST000019    Meloryna     Massah      03/22/1999    Associate        150900         1      5554324321
+
+----------------------------------------------------- Gender=Male ------------------------------------------------------
+
+                                                                                              Number
+                                                                                                of
+                                                                               Approximate    People
+             Customer_     First                      Date of    Employment       Annual      in the
+      Obs    ID            Name       Last Name         Birth      Status         Income      family    Home Phone
+
+        9    CUST000001    Kicheal    Mosley       10/25/1967    Associate        500000         4      3452345786
+       10    CUST000002    Carl       Mohat        10/14/1956    Associate         45000         3      2346543478
+       11    CUST000005    John       Vincent      12/12/1945    Associate         67000         3      4564564566
+       12    CUST000010    Hosein     Hazar        10/24/1979    Client            70000         5      6654543210
+       13    CUST000011    William    Montbllan    11/25/1977    Associate        500000         4      3452345786
+       14    CUST000012    Carl       Mohat        10/14/2000    Associate         45000         3      2346543478
+       15    CUST000015    Gebreil    Vinous       10/12/1965    Associate         67000         4      4564564566
+       16    CUST000016    Rofael     Honk         12/16/1998    Client            30000         2      5675675677
+       17    CUST000017    Mansor     Mostafa      12/15/1998    Client            29000         1      7778889990
+       18    CUST000020    Eric       Natan        11/24/1979    Client            70000         4      6654543210
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026     2
+
+                                          Obs    Gender          Age    Income
+
+                                            1    Female    20-64 Yrs     23400
+                                            2    Female    20-64 Yrs     45000
+                                            3    Female    20-64 Yrs     26800
+                                            4    Female    20-64 Yrs     44900
+                                            5    Female    20-64 Yrs     65000
+                                            6    Male      20-64 Yrs     38000
+                                            7    Male      20-64 Yrs     27250
+                                            8    Male      20-64 Yrs     68500
+                                            9    Male      20-64 Yrs     95600
+                                           10    Male      20-64 Yrs     42050
+                                           11    Male      20-64 Yrs     85230
+                                           12    Male      20-64 Yrs     26450
+                                           13    Female      <20 Yrs     23400
+                                           14    Female     >=65 Yrs         .
+                                           15    Female    20-64 Yrs     26800
+                                           16    Female      <20 Yrs     44900
+                                           17    Female     >=65 Yrs     25000
+                                           18    Male        <20 Yrs     28000
+                                           19    Male        <20 Yrs     27250
+                                           20    Male       >=65 Yrs     68500
+                                           21    Male      20-64 Yrs     25600
+                                           22    Male        <20 Yrs         .
+                                           23    Male        <20 Yrs     25230
+                                           24    Male       >=65 Yrs     66450
+                                           25                <20 Yrs     45000
+                                           26    Female            .     35000
+                                           27    Female    20-64 Yrs     25800
+                                           28              20-64 Yrs     55000
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026     3
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     Age         24           35.04           18.51           17.00           68.00
+                     Income      24        45265.00        23530.00        23400.00        95600.00
+                     ------------------------------------------------------------------------------
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026     4
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     Age         24           35.04           18.51           17.00           68.00
+                     Income      24        45265.00        23530.00        23400.00        95600.00
+                     ------------------------------------------------------------------------------
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026     5
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : Income
+
+                                     N
+            Age          Gender    Obs     N            Mean         Std Dev         Minimum         Maximum
+            ------------------------------------------------------------------------------------------------
+            <20 Yrs      Female      2     2        34150.00        15202.80        23400.00        44900.00
+
+                         Male        4     4        30632.50         7701.03        25230.00        42050.00
+
+            20-64 Yrs    Female      6     6        38650.00        16044.41        23400.00        65000.00
+
+                         Male        8     8        51085.00        28102.04        25600.00        95600.00
+
+            >=65 Yrs     Female      2     2        60000.00        49497.47        25000.00        95000.00
+
+                         Male        2     2        67475.00         1449.57        66450.00        68500.00
+            ------------------------------------------------------------------------------------------------
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026     6
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : Income
+
+                      N
+ Age        Gender  Obs   N  N Miss       Minimum       Maximum          Mean        Median       Std Dev      Variance
+ ----------------------------------------------------------------------------------------------------------------------
+ <20 Yrs    Female    2   2       0      23400.00      44900.00      34150.00      34150.00      15202.80  231125000.00
+
+            Male      4   3       1      25230.00      28000.00      26826.67      27250.00       1432.70    2052633.33
+
+ 20-64 Yrs  Female    7   7       0      23400.00      65000.00      36814.29      26800.00      15430.75  238108095.24
+
+            Male      8   8       0      25600.00      95600.00      51085.00      40025.00      28102.04  789724657.14
+
+ >=65 Yrs   Female    2   1       1      25000.00      25000.00      25000.00      25000.00           .             .
+
+            Male      2   2       0      66450.00      68500.00      67475.00      67475.00       1449.57    2101250.00
+ ----------------------------------------------------------------------------------------------------------------------
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026     7
+
+                                                  The MEANS Procedure
+
+           N
+ Gender  Obs  Variable   N  N Miss       Minimum       Maximum          Mean        Median       Std Dev      Variance
+ ---------------------------------------------------------------------------------------------------------------------
+ Female   12  Income    11       1      23400.00      65000.00      35090.91      26800.00      13357.28  178416909.09
+              Age       11       1         18.00         68.00         36.09         26.00         19.14        366.49
+
+ Male     14  Income    13       1      25230.00      95600.00      48008.46      38000.00      25353.99  642824780.77
+              Age       14       0         17.00         67.00         33.29         24.00         18.25        332.99
+ ---------------------------------------------------------------------------------------------------------------------
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026     8
+
+                                                                                                    Standard_
+          Obs    Gender          Age    _TYPE_    _FREQ_    Number     Min      Max         Mean    Deviation
+
+            1                      .       0        24        24      23400    95600    45265.00     23530.00
+            2                <20 Yrs       1         6         6      23400    44900    31805.00      9225.40
+            3              20-64 Yrs       1        14        14      23400    95600    45755.71     23770.29
+            4               >=65 Yrs       1         4         4      25000    95000    63737.50     28913.53
+            5    Female            .       2        10        10      23400    95000    42020.00     23110.40
+            6    Male              .       2        14        14      25230    95600    47582.86     24411.32
+            7    Female      <20 Yrs       3         2         2      23400    44900    34150.00     15202.80
+            8    Female    20-64 Yrs       3         6         6      23400    65000    38650.00     16044.41
+            9    Female     >=65 Yrs       3         2         2      25000    95000    60000.00     49497.47
+           10    Male        <20 Yrs       3         4         4      25230    42050    30632.50      7701.03
+           11    Male      20-64 Yrs       3         8         8      25600    95600    51085.00     28102.04
+           12    Male       >=65 Yrs       3         2         2      66450    68500    67475.00      1449.57
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026     9
+
+                        Gender=Female
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  Age
+
+                                                        Moments
+
+                            N                          10    Sum Weights                 10
+                            Mean                     37.5    Sum Observations           375
+                            Std Deviation      19.5689664    Variance            382.944444
+                            Skewness           0.63396625    Kurtosis            -1.2627267
+                            Uncorrected SS          17509    Corrected SS            3446.5
+                            Coeff Variation    52.1839103    Std Error Mean      6.18825052
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     37.50000     Std Deviation           19.56897
+                                 Median   32.00000     Variance               382.94444
+                                 Mode     18.00000     Range                   50.00000
+                                                       Interquartile Range     36.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.059871    Pr > |t|    0.0002
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.862316    Pr < W       0.0813
+                              Kolmogorov-Smirnov    D     0.221621    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.085396    Pr > W-Sq    0.1578
+                              Anderson-Darling      A-Sq  0.547377    Pr > A-Sq    0.1216
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max            68
+                                                 99%                 68
+                                                 95%                 68
+                                                 90%                 67
+                                                 75% Q3              56
+                                                 50% Median          32
+                                                 25% Q1              20
+                                                 10%                 18
+                                                 5%                  18
+                                                 1%                  18
+                                                 0% Min              18
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             18        9           38        4
+                                             18        6           40        2
+                                             20        8           56        5
+                                             25        3           66       10
+                                             26        1           68        7
+
+
+
+                                                    Frequency Counts           
+
+                                                                  Percents
+                                            Value     Count      Cell       Cum
+                                         --------  --------  --------  --------
+                                               18         2      20.0      20.0
+                                               20         1      10.0      30.0
+                                               25         1      10.0      40.0
+                                               26         1      10.0      50.0
+                                               38         1      10.0      60.0
+                                               40         1      10.0      70.0
+                                               56         1      10.0      80.0
+                                               66         1      10.0      90.0
+                                               68         1      10.0     100.0
+
+
+                        Gender=Female
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026    10
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Income
+
+                                                        Moments
+
+                            N                          10    Sum Weights                 10
+                            Mean                    42020    Sum Observations        420200
+                            Std Deviation      23110.4017    Variance             534090667
+                            Skewness           1.53060767    Kurtosis            2.23260486
+                            Uncorrected SS     2.24636E10    Corrected SS        4806816000
+                            Coeff Variation    54.9985762    Std Error Mean       7308.1507
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     42020.00     Std Deviation              23110
+                                 Median   35850.00     Variance               534090667
+                                 Mode     23400.00     Range                      71600
+                                                       Interquartile Range        20000
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.749745    Pr > |t|    0.0003
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.799652    Pr < W       0.0144
+                              Kolmogorov-Smirnov    D     0.248700    Pr > D       0.0791
+                              Cramer-von Mises      W-Sq  0.136189    Pr > W-Sq    0.0307
+                              Anderson-Darling      A-Sq  0.818049    Pr > A-Sq    0.0227
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         95000
+                                                 99%              95000
+                                                 95%              95000
+                                                 90%              80000
+                                                 75% Q3           45000
+                                                 50% Median       35850
+                                                 25% Q1           25000
+                                                 10%              23400
+                                                 5%               23400
+                                                 1%               23400
+                                                 0% Min           23400
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          23400        6         44900        4
+                                          23400        1         44900        9
+                                          25000       10         45000        2
+                                          26800        8         65000        5
+                                          26800        3         95000        7
+
+
+
+                                                    Frequency Counts           
+
+                                                                  Percents
+                                            Value     Count      Cell       Cum
+                                         --------  --------  --------  --------
+                                            23400         2      20.0      20.0
+                                            25000         1      10.0      30.0
+                                            26800         2      20.0      50.0
+                                            44900         2      20.0      70.0
+                                            45000         1      10.0      80.0
+                                            65000         1      10.0      90.0
+                                            95000         1      10.0     100.0
+
+
+                        Gender=Male
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026    11
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  Age
+
+                                                        Moments
+
+                            N                          14    Sum Weights                 14
+                            Mean               33.2857143    Sum Observations           466
+                            Std Deviation      18.2479865    Variance            332.989011
+                            Skewness           1.05941674    Kurtosis            -0.4447751
+                            Uncorrected SS          19840    Corrected SS        4328.85714
+                            Coeff Variation     54.822277    Std Error Mean      4.87697953
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     33.28571     Std Deviation           18.24799
+                                 Median   24.00000     Variance               332.98901
+                                 Mode     19.00000     Range                   50.00000
+                                                       Interquartile Range     23.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.825067    Pr > |t|    <.0001
+                                    Sign           M         7    Pr >= |M|   0.0001
+                                    Signed Rank    S      52.5    Pr >= |S|   0.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.795083    Pr < W       0.0043
+                              Kolmogorov-Smirnov    D     0.256819    Pr > D       0.0134
+                              Cramer-von Mises      W-Sq  0.206626    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  1.200614    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max            67
+                                                 99%                 67
+                                                 95%                 67
+                                                 90%                 65
+                                                 75% Q3              42
+                                                 50% Median          24
+                                                 25% Q1              19
+                                                 10%                 18
+                                                 5%                  17
+                                                 1%                  17
+                                                 0% Min              17
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             17        8           39        6
+                                             18        9           42        5
+                                             19       13           60        3
+                                             19       12           65       14
+                                             22       11           67       10
+
+
+
+                                                    Frequency Counts           
+
+                                                                  Percents
+                                            Value     Count      Cell       Cum
+                                         --------  --------  --------  --------
+                                               17         1       7.1       7.1
+                                               18         1       7.1      14.3
+                                               19         2      14.3      28.6
+                                               22         2      14.3      42.9
+                                               23         1       7.1      50.0
+                                               25         1       7.1      57.1
+                                               28         1       7.1      64.3
+                                               39         1       7.1      71.4
+                                               42         1       7.1      78.6
+                                               60         1       7.1      85.7
+                                               65         1       7.1      92.9
+                                               67         1       7.1     100.0
+
+
+                        Gender=Male
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026    12
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Income
+
+                                                        Moments
+
+                            N                          14    Sum Weights                 14
+                            Mean               47582.8571    Sum Observations        666160
+                            Std Deviation      24411.3225    Variance             595912668
+                            Skewness           0.81629406    Kurtosis            -0.7337814
+                            Uncorrected SS     3.94447E10    Corrected SS        7746864686
+                            Coeff Variation    51.3027674    Std Error Mean      6524.20038
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     47582.86     Std Deviation              24411
+                                 Median   40025.00     Variance               595912668
+                                 Mode     27250.00     Range                      70370
+                                                       Interquartile Range        41250
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.293286    Pr > |t|    <.0001
+                                    Sign           M         7    Pr >= |M|   0.0001
+                                    Signed Rank    S      52.5    Pr >= |S|   0.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.836441    Pr < W       0.0146
+                              Kolmogorov-Smirnov    D     0.232510    Pr > D       0.0394
+                              Cramer-von Mises      W-Sq  0.166170    Pr > W-Sq    0.0133
+                              Anderson-Darling      A-Sq  0.949877    Pr > A-Sq    0.0122
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         95600
+                                                 99%              95600
+                                                 95%              95600
+                                                 90%              85230
+                                                 75% Q3           68500
+                                                 50% Median       40025
+                                                 25% Q1           27250
+                                                 10%              25600
+                                                 5%               25230
+                                                 1%               25230
+                                                 0% Min           25230
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          25230       13         66450       14
+                                          25600       11         68500        3
+                                          26450        7         68500       10
+                                          27250        9         85230        6
+                                          27250        2         95600        4
+
+
+
+                                                    Frequency Counts           
+
+                                                                  Percents
+                                            Value     Count      Cell       Cum
+                                         --------  --------  --------  --------
+                                            25230         1       7.1       7.1
+                                            25600         1       7.1      14.3
+                                            26450         1       7.1      21.4
+                                            27250         2      14.3      35.7
+                                            28000         1       7.1      42.9
+                                            38000         1       7.1      50.0
+                                            42050         2      14.3      64.3
+                                            66450         1       7.1      71.4
+                                            68500         2      14.3      85.7
+                                            85230         1       7.1      92.9
+                                            95600         1       7.1     100.0
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026    13
+
+                                                   The FREQ Procedure
+
+                                                 Table of Age by Gender
+
+                                          Age       Gender
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Female  |Male    |  Total
+                                          ---------+--------+--------+
+                                          <20 Yrs  |      2 |      4 |      6
+                                                   |   8.33 |  16.67 |  25.00
+                                                   |  33.33 |  66.67 |
+                                                   |  20.00 |  28.57 |
+                                          ---------+--------+--------+
+                                          20-64 Yrs|      6 |      8 |     14
+                                                   |  25.00 |  33.33 |  58.33
+                                                   |  42.86 |  57.14 |
+                                                   |  60.00 |  57.14 |
+                                          ---------+--------+--------+
+                                          >=65 Yrs |      2 |      2 |      4
+                                                   |   8.33 |   8.33 |  16.67
+                                                   |  50.00 |  50.00 |
+                                                   |  20.00 |  14.29 |
+                                          ---------+--------+--------+
+                                          Total          10       14       24
+                                                      41.67    58.33   100.00
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026    14
+
+                                     Obs          Age    Gender    COUNT    PERCENT
+
+                                      1       <20 Yrs    Female      2       8.3333
+                                      2       <20 Yrs    Male        4      16.6667
+                                      3     20-64 Yrs    Female      6      25.0000
+                                      4     20-64 Yrs    Male        8      33.3333
+                                      5      >=65 Yrs    Female      2       8.3333
+                                      6      >=65 Yrs    Male        2       8.3333
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026    15
+
+                                                   The FREQ Procedure
+
+                                                 Table of Gender by Age
+
+                                      Gender     Age
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |<20 Yrs |20-64 Yr|>=65 Yrs|  Total
+                                               |        |s       |        |
+                                      ---------+--------+--------+--------+
+                                      Female   |      2 |      6 |      2 |     10
+                                               |   8.33 |  25.00 |   8.33 |  41.67
+                                               |  20.00 |  60.00 |  20.00 |
+                                               |  33.33 |  42.86 |  50.00 |
+                                      ---------+--------+--------+--------+
+                                      Male     |      4 |      8 |      2 |     14
+                                               |  16.67 |  33.33 |   8.33 |  58.33
+                                               |  28.57 |  57.14 |  14.29 |
+                                               |  66.67 |  57.14 |  50.00 |
+                                      ---------+--------+--------+--------+
+                                      Total           6       14        4       24
+                                                  25.00    58.33    16.67   100.00
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026    16
+
+                                                   The FREQ Procedure
+
+                                                 Table of Gender by Age
+
+                                 Gender     Age
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |.       |<20 Yrs |20-64 Yr|>=65 Yrs|  Total
+                                          |        |        |s       |        |
+                                 ---------+--------+--------+--------+--------+
+                                          |      0 |      1 |      1 |      0 |      2
+                                          |   0.00 |   3.57 |   3.57 |   0.00 |   7.14
+                                          |   0.00 |  50.00 |  50.00 |   0.00 |
+                                          |   0.00 |  14.29 |   6.25 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Female   |      1 |      2 |      7 |      2 |     12
+                                          |   3.57 |   7.14 |  25.00 |   7.14 |  42.86
+                                          |   8.33 |  16.67 |  58.33 |  16.67 |
+                                          | 100.00 |  28.57 |  43.75 |  50.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Male     |      0 |      4 |      8 |      2 |     14
+                                          |   0.00 |  14.29 |  28.57 |   7.14 |  50.00
+                                          |   0.00 |  28.57 |  57.14 |  14.29 |
+                                          |   0.00 |  57.14 |  50.00 |  50.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           1        7       16        4       28
+                                              3.57    25.00    57.14    14.29   100.00
+
+                                                   List of Customers             12:05 Saturday, December 19, 2026    17
+
+                                                   The CORR Procedure
+
+                                             2  Variables:  Age      Income
+
+
+                                                   Simple Statistics
+
+                   Variable         N         Mean      Std Dev         Sum      Minimum      Maximum
+
+                   Age             24     35.04167     18.50847   841.00000     17.00000     68.00000
+                   Income          24  45265.00000  23529.99510     1086360  23400.00000  95600.00000
+
+
+                                        Pearson Correlation Coefficients, N = 24
+                                              Prob > |r| under H0: Rho=0
+
+                                                            Age        Income
+
+                                           Age          1.00000       0.55412
+                                                                       0.0050
+
+                                           Income       0.55412       1.00000
+                                                         0.0050

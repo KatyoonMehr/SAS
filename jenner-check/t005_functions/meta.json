@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_functions",
+  "source_file": "Functions.sas",
+  "source_blob_sha": "b3b3ac7842700c14d4a53f5c8784a82ee1ef27d9",
+  "source_commit": "eac3c35db0b77560ab5d8942160f8c7558868193",
+  "notes": "SAS function walkthrough, lines 36-end, verbatim"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_tabulate_grain",
+  "source_file": "PROC TABULATE.sas",
+  "source_blob_sha": "bcbcef63ed7b622f48fcffe0e9bb3839ec0c3ac3",
+  "source_commit": "eac3c35db0b77560ab5d8942160f8c7558868193",
+  "notes": "grain_production data and PROC TABULATE, lines 149-208 minus two steps"
+}

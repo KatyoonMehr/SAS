@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_simple_statistics",
+  "source_file": "SAS_Simple_Statistics.sas",
+  "source_blob_sha": "6ba399b0256c6fc2e46db93793564bd34e925ddf",
+  "source_commit": "eac3c35db0b77560ab5d8942160f8c7558868193",
+  "notes": "PROC MEANS/SUMMARY/UNIVARIATE/FREQ/CORR walkthrough; LIBNAME path pointed at the current folder and two steps omitted"
+}

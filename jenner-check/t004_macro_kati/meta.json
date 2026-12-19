@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_kati",
+  "source_file": "Macro.sas",
+  "source_blob_sha": "155aa33903c01efc7b27ad099c271bb6da4084fa",
+  "source_commit": "eac3c35db0b77560ab5d8942160f8c7558868193",
+  "notes": "Kati_1, Kati_2 and M_Score macros; fragment of lines 22-108 with a %Kati_2 caller added"
+}

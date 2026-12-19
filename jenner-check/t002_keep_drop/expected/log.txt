@@ -1,0 +1,151 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3
+4          * KEEP , DROP;
+5
+6          DATA auto ;
+7            LENGTH make $ 20 ;
+8            INPUT make $ 1-17 price mpg rep78 hdroom trunk weight length turn
+9                  displ gratio foreign ;
+10         CARDS;
+85         ;
+86         RUN;
+
+NOTE: The data set WORK.AUTO has 74 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+87
+88         PROC CONTENTS DATA=auto;
+89         RUN;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90         PROC PRINT DATA=auto;
+91         RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92
+93
+94         DATA auto_sub1;
+95         SET auto;
+96         KEEP make mpg price;
+97         RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO.
+NOTE: The data set WORK.AUTO_SUB1 has 74 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+98         PROC PRINT DATA=auto_sub1;
+99         RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO_SUB1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+100
+101
+102        DATA auto_sub2;
+103           SET auto (KEEP = make mpg price);
+104        RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO.
+NOTE: The data set WORK.AUTO_SUB2 has 74 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+105        PROC PRINT DATA=auto_sub2;
+106        RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO_SUB2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+107
+108
+109        DATA auto_sub3;
+110           SET auto (DROP = rep78 hdroom trunk weight length
+111                            turn displ gratio foreign);
+112        RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO.
+NOTE: The data set WORK.AUTO_SUB3 has 74 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+113        PROC PRINT DATA=auto_sub3;
+114        RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO_SUB3.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+115
+116
+117        DATA auto_sub4 (DROP=weight length);
+118           SET auto (KEEP=weight length);
+119           size = weight * length;
+120        RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO.
+NOTE: The data set WORK.AUTO_SUB4 has 74 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+121        PROC PRINT DATA=auto_sub4;
+122        RUN;
+
+NOTE: There were 74 observations read from the data set WORK.AUTO_SUB4.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+123
+124        PROC MEANS DATA = auto;
+125        VAR _NUMERIC_;
+126        RUN;
+NOTE: There were 74 observations read from the data set WORK.AUTO.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+127
+128
+129        PROC MEANS DATA = auto;
+130        VAR price--hdroom;
+131        RUN;
+NOTE: There were 74 observations read from the data set WORK.AUTO.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+132
+133
