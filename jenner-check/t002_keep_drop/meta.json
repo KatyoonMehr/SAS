@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_keep_drop",
+  "source_file": "Keep-Drop.sas",
+  "source_blob_sha": "f0dcea15d6ec56d4c5f7d5f55456023d7ce34414",
+  "source_commit": "eac3c35db0b77560ab5d8942160f8c7558868193",
+  "notes": "KEEP/DROP statements and data set options on the auto data, run as written"
+}

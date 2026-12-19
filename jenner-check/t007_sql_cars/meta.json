@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sql_cars",
+  "source_file": "PROC SQL.sas",
+  "source_blob_sha": "acdf8bf1956282b8f31ebe71e762001a80c880c3",
+  "source_commit": "eac3c35db0b77560ab5d8942160f8c7558868193",
+  "notes": "PROC SQL queries on sashelp.cars versus DATA step equivalents, lines from DATA HORSE_POWER"
+}

@@ -1,0 +1,111 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          DATA HORSE_POWER;
+4          LENGTH HORSE_POWER $12;
+5          SET SASHELP.CARS;
+6              IF ENGINESIZE<=2 THEN HORSE_POWER="LOW";
+7            	ELSE IF 2<ENGINESIZE<=3 THEN HORSE_POWER="INTERMEDIATE";
+8              ELSE HORSE_POWER="HIGH";
+9          RUN;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.HORSE_POWER has 100 observations and 16 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+10         PROC PRINT DATA=HORSE_POWER;
+11         VAR type make ENGINESIZE HORSE_POWER;
+12         RUN;
+
+NOTE: There were 100 observations read from the data set WORK.HORSE_POWER.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+13         /*Or*/
+14         PROC SQL;
+15         SELECT enginesize, make, type,
+16         CASE
+17         	WHEN  enginesize<=2   THEN "LOW"
+18         	WHEN 2<enginesize<=3  THEN "INTERMEDIATE"
+19         	ELSE                       "HIGH"
+20         	END "HORSE_POWER"
+21         FROM sashelp.cars;
+22         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+23
+24         PROC SQL;
+25         SELECT COUNT(type) AS count
+26         FROM sashelp.cars;
+27         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29         PROC SQL;
+30         SELECT COUNT(DISTINCT type) AS count_type
+31         FROM sashelp.cars;
+32         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33
+34         PROC SQL;
+35         SELECT DISTINCT type
+36         FROM sashelp.cars;
+37         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+38
+39         PROC SQL;
+40         SELECT type, SUM(invoice)AS total_amt_by_type format=dollar12.,
+41                      MEAN(invoice)AS avg_amt_by_type format=dollar12.,
+42         			 N(invoice)AS num_cars_by_type
+43         FROM sashelp.cars
+44         GROUP BY type;
+45         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+46
+47         PROC SQL;
+48         SELECT * FROM sashelp.cars
+49         GROUP BY type
+50         ORDER BY type;
+51         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+52
+53         PROC SQL;
+54         SELECT origin, type, sum(invoice) AS total_amt
+55         FROM sashelp.cars
+56         GROUP BY origin, type
+57         ORDER BY origin DESC, type DESC;
+58         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+59         *----------------------------------;

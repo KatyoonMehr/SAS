@@ -1,0 +1,571 @@
+                                                   The Jenner System             12:05 Saturday, December 19, 2026     1
+
+                                                              Engine
+                                   Obs    Type      Make       Size     HORSE_POWER
+
+                                     1    Sedan     Make A      2.6     INTERMEDIATE
+                                     2    Sedan     Make A      2.9     INTERMEDIATE
+                                     3    Sedan     Make A      2.8     INTERMEDIATE
+                                     4    Sedan     Make A      2.5     INTERMEDIATE
+                                     5    Sedan     Make A      2.9     INTERMEDIATE
+                                     6    Sports    Make A      3.6     HIGH
+                                     7    SUV       Make A      4.2     HIGH
+                                     8    Sedan     Make A      2.9     INTERMEDIATE
+                                     9    Sedan     Make A      2.5     INTERMEDIATE
+                                    10    Sports    Make A      3.6     HIGH
+                                    11    Sedan     Make A      2.8     INTERMEDIATE
+                                    12    Sedan     Make A      3.2     HIGH
+                                    13    Sedan     Make A      2.5     INTERMEDIATE
+                                    14    SUV       Make A      4.5     HIGH
+                                    15    Sedan     Make A      2.6     INTERMEDIATE
+                                    16    Sedan     Make A      2.8     INTERMEDIATE
+                                    17    Wagon     Make A      3.0     INTERMEDIATE
+                                    18    Sports    Make A      3.9     HIGH
+                                    19    SUV       Make B      4.2     HIGH
+                                    20    Sedan     Make B      2.6     INTERMEDIATE
+                                    21    Sedan     Make B      2.9     INTERMEDIATE
+                                    22    Wagon     Make B      2.7     INTERMEDIATE
+                                    23    Sports    Make B      3.7     HIGH
+                                    24    Sedan     Make B      2.9     INTERMEDIATE
+                                    25    Sedan     Make B      2.7     INTERMEDIATE
+                                    26    Sedan     Make B      2.5     INTERMEDIATE
+                                    27    Sedan     Make B      2.9     INTERMEDIATE
+                                    28    Sedan     Make B      2.7     INTERMEDIATE
+                                    29    Sports    Make B      3.4     HIGH
+                                    30    SUV       Make B      3.9     HIGH
+                                    31    Sedan     Make B      2.6     INTERMEDIATE
+                                    32    Sedan     Make B      2.8     INTERMEDIATE
+                                    33    Sedan     Make B      2.6     INTERMEDIATE
+                                    34    Sedan     Make B      3.0     INTERMEDIATE
+                                    35    Sedan     Make B      2.2     INTERMEDIATE
+                                    36    Sedan     Make C      2.4     INTERMEDIATE
+                                    37    Sedan     Make C      2.6     INTERMEDIATE
+                                    38    Sedan     Make C      2.3     INTERMEDIATE
+                                    39    Sedan     Make C      2.7     INTERMEDIATE
+                                    40    Sedan     Make C      2.6     INTERMEDIATE
+                                    41    SUV       Make C      4.0     HIGH
+                                    42    Sedan     Make C      2.3     INTERMEDIATE
+                                    43    Sedan     Make C      2.7     INTERMEDIATE
+                                    44    Wagon     Make C      3.1     HIGH
+                                    45    Sports    Make C      3.4     HIGH
+                                    46    Sedan     Make C      2.7     INTERMEDIATE
+                                    47    Sedan     Make C      2.4     INTERMEDIATE
+                                    48    Sedan     Make C      2.3     INTERMEDIATE
+                                    49    Sedan     Make C      2.6     INTERMEDIATE
+                                    50    Sedan     Make C      2.4     INTERMEDIATE
+                                    51    Sports    Make C      3.7     HIGH
+                                    52    SUV       Make C      3.7     HIGH
+                                    53    Sedan     Make D      2.4     INTERMEDIATE
+                                    54    Sedan     Make D      2.8     INTERMEDIATE
+                                    55    Wagon     Make D      2.5     INTERMEDIATE
+                                    56    Sports    Make D      3.5     HIGH
+                                    57    SUV       Make D      4.0     HIGH
+                                    58    Sedan     Make D      2.3     INTERMEDIATE
+                                    59    Sedan     Make D      2.7     INTERMEDIATE
+                                    60    Sedan     Make D      2.7     INTERMEDIATE
+                                    61    Sedan     Make D      2.5     INTERMEDIATE
+                                    62    Sedan     Make D      2.3     INTERMEDIATE
+                                    63    SUV       Make D      3.7     HIGH
+                                    64    Sedan     Make D      2.1     INTERMEDIATE
+                                    65    Sedan     Make D      2.4     INTERMEDIATE
+                                    66    Wagon     Make D      2.8     INTERMEDIATE
+                                    67    Sports    Make D      3.2     HIGH
+                                    68    Sedan     Make D      2.4     INTERMEDIATE
+                                    69    Sedan     Make D      2.8     INTERMEDIATE
+                                    70    Sedan     Make D      2.0     LOW
+                                    71    Sedan     Make E      2.4     INTERMEDIATE
+                                    72    Sedan     Make E      2.2     INTERMEDIATE
+                                    73    Wagon     Make E      2.6     INTERMEDIATE
+                                    74    Sports    Make E      3.5     HIGH
+                                    75    Sedan     Make E      2.2     INTERMEDIATE
+                                    76    Sedan     Make E      2.5     INTERMEDIATE
+                                    77    Sedan     Make E      2.4     INTERMEDIATE
+                                    78    SUV       Make E      3.8     HIGH
+                                    79    Sedan     Make E      2.1     INTERMEDIATE
+                                    80    Sedan     Make E      2.5     INTERMEDIATE
+                                    81    Wagon     Make E      2.9     INTERMEDIATE
+                                    82    Sports    Make E      3.2     HIGH
+                                    83    SUV       Make E      3.8     HIGH
+                                    84    Sedan     Make E      2.1     INTERMEDIATE
+                                    85    Sedan     Make E      2.5     INTERMEDIATE
+                                    86    Sedan     Make E      2.4     INTERMEDIATE
+                                    87    Sedan     Make E      2.2     INTERMEDIATE
+                                    88    Sedan     Make E      2.1     INTERMEDIATE
+                                    89    SUV       Make E      3.5     HIGH
+                                    90    Truck     Make F      4.8     HIGH
+                                    91    Sedan     Make F      2.2     INTERMEDIATE
+                                    92    Sedan     Make F      2.6     INTERMEDIATE
+                                    93    Sedan     Make F      3.2     HIGH
+                                    94    SUV       Make F      3.8     HIGH
+                                    95    Truck     Make F      4.2     HIGH
+                                    96    Sedan     Make F      2.2     INTERMEDIATE
+                                    97    Sedan     Make F      1.9     LOW
+                                    98    Wagon     Make F      2.3     INTERMEDIATE
+                                    99    Sports    Make F      3.3     HIGH
+                                   100    Sedan     Make F      1.9     LOW
+
+                                                   The Jenner System             12:05 Saturday, December 19, 2026     2
+
+  Engine
+    size                Vehicle
+(liters)  Manufacturer  type     HORSE_POWER
+---------------------------------------------
+     2.6  Make A        Sedan    INTERMEDIATE
+     2.9  Make A        Sedan    INTERMEDIATE
+     2.8  Make A        Sedan    INTERMEDIATE
+     2.5  Make A        Sedan    INTERMEDIATE
+     2.9  Make A        Sedan    INTERMEDIATE
+     3.6  Make A        Sports   HIGH
+     4.2  Make A        SUV      HIGH
+     2.9  Make A        Sedan    INTERMEDIATE
+     2.5  Make A        Sedan    INTERMEDIATE
+     3.6  Make A        Sports   HIGH
+     2.8  Make A        Sedan    INTERMEDIATE
+     3.2  Make A        Sedan    HIGH
+     2.5  Make A        Sedan    INTERMEDIATE
+     4.5  Make A        SUV      HIGH
+     2.6  Make A        Sedan    INTERMEDIATE
+     2.8  Make A        Sedan    INTERMEDIATE
+       3  Make A        Wagon    INTERMEDIATE
+     3.9  Make A        Sports   HIGH
+     4.2  Make B        SUV      HIGH
+     2.6  Make B        Sedan    INTERMEDIATE
+     2.9  Make B        Sedan    INTERMEDIATE
+     2.7  Make B        Wagon    INTERMEDIATE
+     3.7  Make B        Sports   HIGH
+     2.9  Make B        Sedan    INTERMEDIATE
+     2.7  Make B        Sedan    INTERMEDIATE
+     2.5  Make B        Sedan    INTERMEDIATE
+     2.9  Make B        Sedan    INTERMEDIATE
+     2.7  Make B        Sedan    INTERMEDIATE
+     3.4  Make B        Sports   HIGH
+     3.9  Make B        SUV      HIGH
+     2.6  Make B        Sedan    INTERMEDIATE
+     2.8  Make B        Sedan    INTERMEDIATE
+     2.6  Make B        Sedan    INTERMEDIATE
+       3  Make B        Sedan    INTERMEDIATE
+     2.2  Make B        Sedan    INTERMEDIATE
+     2.4  Make C        Sedan    INTERMEDIATE
+     2.6  Make C        Sedan    INTERMEDIATE
+     2.3  Make C        Sedan    INTERMEDIATE
+     2.7  Make C        Sedan    INTERMEDIATE
+     2.6  Make C        Sedan    INTERMEDIATE
+       4  Make C        SUV      HIGH
+     2.3  Make C        Sedan    INTERMEDIATE
+     2.7  Make C        Sedan    INTERMEDIATE
+     3.1  Make C        Wagon    HIGH
+     3.4  Make C        Sports   HIGH
+     2.7  Make C        Sedan    INTERMEDIATE
+     2.4  Make C        Sedan    INTERMEDIATE
+     2.3  Make C        Sedan    INTERMEDIATE
+     2.6  Make C        Sedan    INTERMEDIATE
+     2.4  Make C        Sedan    INTERMEDIATE
+     3.7  Make C        Sports   HIGH
+     3.7  Make C        SUV      HIGH
+     2.4  Make D        Sedan    INTERMEDIATE
+     2.8  Make D        Sedan    INTERMEDIATE
+     2.5  Make D        Wagon    INTERMEDIATE
+     3.5  Make D        Sports   HIGH
+       4  Make D        SUV      HIGH
+     2.3  Make D        Sedan    INTERMEDIATE
+     2.7  Make D        Sedan    INTERMEDIATE
+     2.7  Make D        Sedan    INTERMEDIATE
+     2.5  Make D        Sedan    INTERMEDIATE
+     2.3  Make D        Sedan    INTERMEDIATE
+     3.7  Make D        SUV      HIGH
+     2.1  Make D        Sedan    INTERMEDIATE
+     2.4  Make D        Sedan    INTERMEDIATE
+     2.8  Make D        Wagon    INTERMEDIATE
+     3.2  Make D        Sports   HIGH
+     2.4  Make D        Sedan    INTERMEDIATE
+     2.8  Make D        Sedan    INTERMEDIATE
+       2  Make D        Sedan    LOW
+     2.4  Make E        Sedan    INTERMEDIATE
+     2.2  Make E        Sedan    INTERMEDIATE
+     2.6  Make E        Wagon    INTERMEDIATE
+     3.5  Make E        Sports   HIGH
+     2.2  Make E        Sedan    INTERMEDIATE
+     2.5  Make E        Sedan    INTERMEDIATE
+     2.4  Make E        Sedan    INTERMEDIATE
+     3.8  Make E        SUV      HIGH
+     2.1  Make E        Sedan    INTERMEDIATE
+     2.5  Make E        Sedan    INTERMEDIATE
+     2.9  Make E        Wagon    INTERMEDIATE
+     3.2  Make E        Sports   HIGH
+     3.8  Make E        SUV      HIGH
+     2.1  Make E        Sedan    INTERMEDIATE
+     2.5  Make E        Sedan    INTERMEDIATE
+     2.4  Make E        Sedan    INTERMEDIATE
+     2.2  Make E        Sedan    INTERMEDIATE
+     2.1  Make E        Sedan    INTERMEDIATE
+     3.5  Make E        SUV      HIGH
+     4.8  Make F        Truck    HIGH
+     2.2  Make F        Sedan    INTERMEDIATE
+     2.6  Make F        Sedan    INTERMEDIATE
+     3.2  Make F        Sedan    HIGH
+     3.8  Make F        SUV      HIGH
+     4.2  Make F        Truck    HIGH
+     2.2  Make F        Sedan    INTERMEDIATE
+     1.9  Make F        Sedan    LOW
+     2.3  Make F        Wagon    INTERMEDIATE
+     3.3  Make F        Sports   HIGH
+     1.9  Make F        Sedan    LOW
+                                                   The Jenner System             12:05 Saturday, December 19, 2026     3
+
+   count
+--------
+     100
+                                                   The Jenner System             12:05 Saturday, December 19, 2026     4
+
+count_type
+----------
+         5
+                                                   The Jenner System             12:05 Saturday, December 19, 2026     5
+
+Vehicle
+type
+-------
+SUV
+Sedan
+Sports
+Truck
+Wagon
+                                                   The Jenner System             12:05 Saturday, December 19, 2026     6
+
+Vehicle
+type     total_amt_by_type  avg_amt_by_type  num_cars_by_type
+-------------------------------------------------------------
+SUV               $380,955          $31,746                12
+Sedan           $1,536,421          $23,279                66
+Sports            $496,002          $41,334                12
+Truck              $55,698          $27,849                 2
+Wagon             $178,553          $22,319                 8
+                                                   The Jenner System             12:05 Saturday, December 19, 2026     7
+
+                                                                                                                City
+                                    Region  Drive  Manufacturer              Engine                            miles
+                           Vehicle  of      train     suggested   Invoice      size  Number of     Maximum       per
+Manufacturer  Model name   type     origin  type   retail price     price  (liters)  cylinders  horsepower    gallon
+ Highway
+   miles    Weight               Length
+     per        in  Wheelbase        in
+  gallon    pounds  in inches    inches
+--------------------------------------------------------------------------------------------------------------------
+Make F        E210 SUV     SUV      USA     All           30490     27441       3.8          8         243        14
+      18      4385        113       181
+
+Make A        G839 SUV     SUV      Asia    Front         41670     37086       4.2          8         309        12
+      22      5260        111       175
+
+Make A        S925 SUV     SUV      Asia    All           32550     29295       4.5          8         201        17
+      23      3930        110       196
+
+Make B        A962 SUV     SUV      Europe  All           43665     40171       4.2          8         264        13
+      17      5245        105       178
+
+Make B        R876 SUV     SUV      Europe  All           34790     31658       3.9          8         281        16
+      24      4985        106       195
+
+Make C        G999 SUV     SUV      Europe  Front         35570     31657         4          8         236        17
+      20      5030        108       197
+
+Make C        V913 SUV     SUV      Europe  All           44690     39327       3.7          8         253        13
+      18      4765        109       177
+
+Make D        E950 SUV     SUV      USA     All           36590     32931         4          8         191        17
+      20      4550        104       197
+
+Make D        R136 SUV     SUV      USA     All           27470     24997       3.7          8         208        13
+      22      4815        115       179
+
+Make E        G259 SUV     SUV      USA     Front         29465     26223       3.8          8         254        14
+      17      4865        105       182
+
+Make E        M987 SUV     SUV      USA     Front         28495     26215       3.8          8         288        13
+      22      4335        107       178
+
+Make E        V173 SUV     SUV      USA     All           38585     33954       3.5          8         271        18
+      24      4600        106       173
+
+Make C        T236 4dr     Sedan    Europe  Front         24665     22445       2.6          6         226        20
+      27      3745        102       176
+
+Make A        T506 4dr     Sedan    Asia    Front         21375     19451       2.6          6         232        23
+      29      3160        100       181
+
+Make A        T976 4dr     Sedan    Asia    Front         28770     26180       2.8          6         228        23
+      30      2810        105       192
+
+Make A        E592 4dr     Sedan    Asia    Front         26255     24154       2.9          6         200        20
+      30      3195        111       190
+
+Make B        C113 4dr     Sedan    Europe  All           20670     18189       2.6          6         161        19
+      32      3570        108       185
+
+Make B        C543 4dr     Sedan    Europe  Front         26275     23122       2.9          6         165        19
+      31      3300        103       189
+
+Make B        G371 4dr     Sedan    Europe  Front         29520     26863       2.9          6         229        18
+      28      3685        105       197
+
+Make B        G801 4dr     Sedan    Europe  Front         22130     20138       2.7          6         233        25
+      27      2950        104       175
+
+Make B        G841 4dr     Sedan    Europe  Front         23910     21758       2.5          6         225        18
+      29      2875        109       182
+
+Make B        M199 4dr     Sedan    Europe  Rear          25550     22739       2.9          6         198        24
+      33      3610        107       194
+
+Make B        M629 4dr     Sedan    Europe  Front         31155     27727       2.7          6         202        24
+      32      3335        106       197
+
+Make B        S457 4dr     Sedan    Europe  Front         21400     19688       2.6          6         197        22
+      30      3260        104       180
+
+Make B        S927 4dr     Sedan    Europe  Front         28790     26486       2.8          6         193        23
+      30      2910        109       191
+
+Make B        V285 4dr     Sedan    Europe  Rear          24640     22176       2.6          6         166        21
+      27      3645        106       177
+
+Make B        V715 4dr     Sedan    Europe  Front         23035     20731         3          6         170        21
+      26      3375        105       192
+
+Make B        V755 4dr     Sedan    Europe  Front         32035     28831       2.2          6         162        21
+      28      2835        110       174
+
+Make C        A494 4dr     Sedan    Europe  Front         26300     23407       2.4          6         199        19
+      32      3400        111       188
+
+Make C        A964 4dr     Sedan    Europe  Rear          20690     18414       2.6          6         195        19
+      33      3050        100       185
+
+Make C        E322 4dr     Sedan    Europe  Front         29545     27181       2.3          6         168        25
+      29      3785        101       197
+
+Make C        E752 4dr     Sedan    Europe  All           22150     20378       2.7          6         172        25
+      28      3515        108       174
+
+Make C        E792 4dr     Sedan    Europe  Front         23935     22020       2.6          6         190        25
+      30      2975        102       181
+
+Make A        A804 4dr     Sedan    Asia    Front         32010     28488       2.8          6         223        22
+      27      2735        102       174
+
+Make C        K150 4dr     Sedan    Europe  Rear          19785     17806       2.3          6         163        24
+      26      3710        103       193
+
+Make C        K580 4dr     Sedan    Europe  Front         31180     28062       2.7          6         167        23
+      33      3435        110       182
+
+Make C        R408 4dr     Sedan    Europe  Front         21420     18849       2.7          6         231        22
+      30      2740        100       179
+
+Make C        R838 4dr     Sedan    Europe  Rear          27030     23786       2.4          6         234        21
+      29      3090        107       182
+
+Make C        R878 4dr     Sedan    Europe  All           28815     25357       2.3          6         227        22
+      31      3010        101       176
+
+Make A        A334 4dr     Sedan    Asia    Rear          24620     21911       2.6          6         227        21
+      26      3545        102       178
+
+Make C        T666 4dr     Sedan    Europe  Front         30275     27550       2.4          6         230        20
+      27      3475        109       191
+
+Make A        K420 4dr     Sedan    Asia    Rear          29500     26550       2.9          6         169        18
+      27      3585        101       186
+
+Make D        C273 4dr     Sedan    USA     Front         29565     26017       2.4          6         228        24
+      30      2800        105       196
+
+Make D        C703 4dr     Sedan    USA     Rear          22175     19514       2.8          6         231        24
+      29      3615        100       173
+
+Make A        K890 4dr     Sedan    Asia    Front         23890     21501       2.5          6         165        19
+      28      2770        105       183
+
+Make A        A764 4dr     Sedan    Asia    Front         23010     20478       2.9          6         231        21
+      33      3275        109       193
+
+Make D        G531 4dr     Sedan    USA     Front         31200     28392       2.7          6         200        23
+      26      3535        102       182
+
+Make D        M359 4dr     Sedan    USA     Front         21445     19086       2.7          6         196        21
+      31      2840        104       178
+
+Make D        M789 4dr     Sedan    USA     Rear          27050     24074       2.5          6         199        21
+      30      3650        111       194
+
+Make D        M829 4dr     Sedan    USA     Rear          28835     25663       2.3          6         192        22
+      32      3110        109       175
+
+Make D        S187 4dr     Sedan    USA     Front         24690     22714       2.1          6         165        20
+      28      2765        106       187
+
+Make D        S617 4dr     Sedan    USA     All           30295     27871       2.4          6         168        19
+      27      3575        101       190
+
+Make D        V445 4dr     Sedan    USA     Front         26325     23692       2.4          6         164        18
+      32      2880        103       173
+
+Make D        V875 4dr     Sedan    USA     Front         31930     28737       2.8          6         167        18
+      31      3225        103       176
+
+Make D        V915 4dr     Sedan    USA     Rear          27930     25137         2          6         160        18
+      33      3150        108       184
+
+Make E        A224 4dr     Sedan    USA     Front         29590     26335       2.4          6         192        24
+      30      2905        109       195
+
+Make E        A654 4dr     Sedan    USA     Rear          22195     19753       2.2          6         196        24
+      29      3715        108       184
+
+Make E        E482 4dr     Sedan    USA     All           25440     23404       2.2          6         165        22
+      26      3640        110       181
+
+Make E        E912 4dr     Sedan    USA     Front         23830     21923       2.5          6         169        22
+      26      3365        106       184
+
+Make E        E952 4dr     Sedan    USA     Front         19830     18243       2.4          6         162        22
+      27      3290        111       178
+
+Make A        R248 4dr     Sedan    Asia    All           25525     22462       2.8          6         164        25
+      33      3505        103       195
+
+Make E        K310 4dr     Sedan    USA     Front         21465     19318       2.1          6         229        21
+      32      2940        100       177
+
+Make E        K740 4dr     Sedan    USA     Front         27075     24367       2.5          6         233        20
+      31      3750        108       193
+
+Make A        R678 4dr     Sedan    Asia    Front         31135     27398       3.2          8         168        24
+      32      3235        110       198
+
+Make E        R138 4dr     Sedan    USA     Front         24710     21744       2.1          6         225        19
+      29      2865        110       186
+
+Make E        R568 4dr     Sedan    USA     Rear          30320     26681       2.5          6         228        19
+      28      3675        109       189
+
+Make E        T396 4dr     Sedan    USA     Front         26345     23973       2.4          6         197        25
+      33      2980        111       198
+
+Make E        T826 4dr     Sedan    USA     Front         31955     29079       2.2          6         201        25
+      32      3330        107       175
+
+Make E        T866 4dr     Sedan    USA     Front         27955     25439       2.1          6         194        18
+      26      3250        100       183
+
+Make A        R718 4dr     Sedan    Asia    Front         27135     23878       2.5          6         160        25
+      33      3780        103       180
+
+Make F        C433 4dr     Sedan    USA     Rear          25465     22409       2.2          6         199        21
+      27      3120        102       180
+
+Make F        C863 4dr     Sedan    USA     Front         23855     20992       2.6          6         203        21
+      26      3465        110       195
+
+Make F        C903 4dr     Sedan    USA     Front         19855     17472       3.2          8         195        22
+      28      3390        107       177
+
+Make A        E162 4dr     Sedan    Asia    Front         20645     18993       2.5          6         196        20
+      31      3470        104       174
+
+Make F        G261 4dr     Sedan    USA     Front         21490     19555       2.2          6         194        20
+      32      3040        104       189
+
+Make F        G691 4dr     Sedan    USA     Front         27100     24661       1.9          4         198        20
+      31      2770        100       192
+
+Make F        M519 4dr     Sedan    USA     Rear          30340     27002       1.9          4         167        18
+      29      3775        101       189
+
+Make D        G101 4dr     Sedan    USA     Front         19810     18027       2.3          6         197        23
+      27      3190        107       192
+
+Make A        M471 2dr     Sports   Asia    Rear          49000     44590       3.6          8         318        15
+      28      3835        102       184
+
+Make E        M791 2dr     Sports   USA     Rear          44795     40763       3.2          8         287        17
+      23      3650         96       179
+
+Make D        T668 2dr     Sports   USA     All           54795     48219       3.2          8         257        16
+      28      3795         94       188
+
+Make C        M631 2dr     Sports   Europe  Rear          46895     42674       3.4          8         235        20
+      25      3735         99       168
+
+Make D        E754 2dr     Sports   USA     Rear          49675     44210       3.5          8         265        20
+      22      3590        105       171
+
+Make B        E594 2dr     Sports   Europe  Rear          38995     34705       3.7          8         348        15
+      23      3675         96       187
+
+Make E        C705 2dr     Sports   USA     Rear          39700     35730       3.5          8         279        20
+      22      2755         97       170
+
+Make A        V557 2dr     Sports   Asia    Rear          43880     40369       3.9          8         326        19
+      21      3615        101       167
+
+Make B        R680 2dr     Sports   Europe  Rear          56875     51187       3.4          8         356        20
+      25      3470         95       169
+
+Make A        G643 2dr     Sports   Asia    All           48970     43093       3.6          8         334        16
+      23      3410        100       175
+
+Make F        K742 2dr     Sports   USA     Rear          34815     32029       3.3          8         317        16
+      24      2820        104       178
+
+Make C        V717 2dr     Sports   Europe  Rear          41775     38433       3.7          8         227        16
+      27      3530         98       177
+
+Make F        A248 Pickup  Truck    USA     All           31770     27957       4.8         12         214        15
+      17      4575        124       221
+
+Make F        E556 Pickup  Truck    USA     All           30485     27741       4.2          8         271        12
+      23      3990        130       208
+
+Make A        V321 Wagon   Wagon    Asia    Front         25180     22913         3          6         173        23
+      27      3210        100       177
+
+Make E        M555 Wagon   Wagon    USA     Front         22875     20587       2.9          6         224        21
+      29      2990        107       189
+
+Make C        M395 Wagon   Wagon    Europe  All           26195     23575       3.1          6         168        24
+      31      3585        110       179
+
+Make D        T432 Wagon   Wagon    USA     Front         24095     22167       2.8          6         210        20
+      26      3455        105       187
+
+Make D        E518 Wagon   Wagon    USA     All           24975     21978       2.5          6         182        17
+      27      3370        104       181
+
+Make B        E358 Wagon   Wagon    Europe  Front         28295     24899       2.7          6         218        19
+      29      2830        107       185
+
+Make E        C469 Wagon   Wagon    USA     Front         22000     19580       2.6          6         164        24
+      28      3075        108       181
+
+Make F        K506 Wagon   Wagon    USA     All           25115     22854       2.3          6         206        20
+      30      3830         99       188
+                                                   The Jenner System             12:05 Saturday, December 19, 2026     8
+
+Region
+of      Vehicle
+origin  type     total_amt
+--------------------------
+USA     Wagon       107166
+USA     Truck        55698
+USA     Sports      200951
+USA     Sedan       701274
+USA     SUV         171761
+Europe  Wagon        48474
+Europe  Sports      166999
+Europe  Sedan       553703
+Europe  SUV         142813
+Asia    Wagon        22913
+Asia    Sports      128052
+Asia    Sedan       281444
+Asia    SUV          66381

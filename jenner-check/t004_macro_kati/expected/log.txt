@@ -1,0 +1,116 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3
+4          DATA Test;
+5          INPUT Gender $ Age Income @@;
+6          DATALINES;
+13         ;
+14         RUN;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.TEST has 24 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16
+17         %MACRO Kati_1(MacroData=, Var1=, Var2=);
+18         PROC SORT DATA=&MacroData;
+19         By &Var1;
+20         RUN;
+21         PROC PRINT DATA=&MacroData NOOBS;
+22         BY &Var1;
+23         TITLE 'Categorised by &Var';
+24         SUM &Var2;
+25         RUN;
+26         %MEND Kati_1;
+27
+28         %Kati_1 (MacroData=TEST, Var1=Gender, Var2=Income);
+NOTE: There were 24 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.TEST has 24 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+
+NOTE: There were 24 observations read from the data set WORK.TEST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29         %MACRO Kati_2;
+30         PROC SORT DATA=&MacroData;
+31         By &Var1;
+32         RUN;
+33         PROC PRINT DATA=&MacroData NOOBS;
+34         BY &Var1;
+35         TITLE 'Categorised by &Var';
+36         SUM &Var2;
+37         RUN;
+38         %MEND Kati_2;
+39
+40         %LET MacroData=Test;
+41         %LET Var1=Gender;
+42         %lET Var2=Income;
+43         %Kati_2;
+NOTE: There were 24 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.TEST has 24 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+
+NOTE: There were 24 observations read from the data set WORK.TEST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45         DATA Score;
+46         INPUT ID S1 S2 S3;
+47         CARDS;
+58         ;
+59         RUN;
+
+NOTE: The data set WORK.SCORE has 10 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         %LET data=Score;
+62         %LET Var1=s1;
+63         %LET Var2=s2;
+64         %LET Var3=s3;
+65
+66         %MACRO M_Score (data=, Var1=, Var2=, Var3=);
+67         PROC MEANS DATA=&data ;
+68         VAR &Var1 &Var2 &Var3;
+69         RUN;
+70         PROC PRINT DATA=&data;
+71         SUM &Var1 &Var2 &Var3;
+72         RUN;
+73         %MEND M_Score;
+74
+75         %M_Score (data=&data, Var1=&var1, Var2=&var2, Var3=&var3);
+NOTE: There were 10 observations read from the data set WORK.SCORE.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+
+NOTE: There were 10 observations read from the data set WORK.SCORE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

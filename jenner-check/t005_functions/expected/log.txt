@@ -1,0 +1,466 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          DATA _NULL_; *data value;
+4          x = MDY(10,19,1999);
+5          PUT x=;
+6          RUN;
+x=14536
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+7
+8
+9          *Numeric Functions;
+10         DATA _NULL_;
+11         x = 9.1;
+12         y = 6;
+13         z = SQRT(x**2 + y**2);
+14         PUT z=;           /* display variable and value */
+15         PUT (x y z) (=);
+16         RUN;
+z=10.9
+x=9.1 y=6 z=10.9
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18
+19         DATA _NULL_;
+20         x1 =  55;
+21         x2 = 35;
+22         x3 = 6;
+23         x4 = SUM(OF x1-x3, 5);
+24         PUT x4=;
+25         RUN;
+x4=101
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26
+27
+28         DATA _NULL_;
+29         x1=5; x2=6; x3=4; x4=9;
+30         y1=34; y2=12; y3=74; y4=39;
+31         result = SUM(OF x1-x4, OF y1-y5);
+32         PUT result=;
+33         PUT (x1 x2 x3 x4 y1 y2 y3 y4 y5)(=);
+34         RUN;
+NOTE: Variable y5 is uninitialized.
+result=183
+x1=5 x2=6 x3=4 x4=9 y1=34 y2=12 y3=74 y4=39 y5=.
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35
+36
+37         DATA _NULL_;
+38         y1=20;
+39         y2=30;
+40         x6=SUM(OF y:);
+41         PUT x6=;
+42         RUN;
+x6=50
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44
+45         *mean, min, max, median;
+46         DATA _NULL_;
+47         x1=55;
+48         x2=35;
+49         x3=6;
+50         x4=.;
+51         count = N(OF x1-x4, 5);
+52         missore = NMISS(OF x1-x4, 5);
+53         meanscore = MEAN(OF x1-x4, 5);
+54         average1 = ROUND(meanscore,.1);
+55         average2 = INT(meanscore);
+56         PUT _ALL_;
+57         RUN;
+x1=55 x2=35 x3=6 x4=. count=4 missore=1 meanscore=25.25 average1=25.3 average2=25 _ERROR_=0 _N_=1
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59
+60         DATA _NULL_;
+61         x1=55/6;
+62         x2=37/3;
+63         x3=7/8;
+64         roundx1 = ROUND(x1,.2);
+65         ceil1 = CEIL(x2);
+66         ceil2 = CEIL(0.25);
+67         floor1 = FLOOR(x2);
+68         floor2 = FLOOR(10.75);
+69         floor3 = FLOOR(10.25);
+70         PUT _ALL_;
+71         RUN;
+x1=9.1666666667 x2=12.333333333 x3=0.875 roundx1=9.2 ceil1=13 ceil2=1 floor1=12 floor2=10 floor3=10 _ERROR_=0 _N_=1
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+72
+73
+74         *Character Functions;
+75         DATA _NULL_;
+76         Full_name = 'Kati    S.     Mehr';
+77         New_name = COMPBL(full_name);
+78         PUT _ALL_;
+79         RUN;
+Full_name=Kati    S.     Mehr New_name=Kati S. Mehr _ERROR_=0 _N_=1
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+80
+81
+82         DATA _NULL_;
+83         Full_name = 'Kati    S.     Mehr';
+84         New_name = COMPRESS(full_name);
+85         Address="40 Eglinton-Ave. E, Toronto, M4P3A2";
+86         New_add = COMPRESS(address,",.-");
+87         PUT _ALL_;
+88         RUN;
+Full_name=Kati    S.     Mehr New_name=KatiS.Mehr Address=40 Eglinton-Ave. E, Toronto, M4P3A2
+New_add=40 EglintonAve E Toronto M4P3A2 _ERROR_=0 _N_=1
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90
+91         DATA test1;
+92         INPUT name $5. +4 gender $1. age height weight;
+93         gender_up = UPCASE(gender);   *LOWCASE;
+94         CARDS;
+100        ;
+101        RUN;
+
+NOTE: The data set WORK.TEST1 has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+102
+103
+104        DATA test2;
+105        First_name = '   Stephen';
+106        Last_name = 'goodnight   ';
+107        First_name_1 = LEFT(first_name);
+108        Last_name_2 = RIGHT(last_name);
+109        ss = propcase('john steven');
+110        PUT _ALL_;
+111        RUN;
+First_name=Stephen Last_name=goodnight First_name_1=Stephen Last_name_2=goodnight ss=John Steven _ERROR_=0 _N_=1
+
+NOTE: The data set WORK.TEST2 has 1 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+112
+113
+114        DATA _NULL_;
+115
+116        Last_name = 'good night';
+117        Last_1 = SUBSTR(last_name,1,3);
+118        Last_2 = SUBSTR(last_name,1,1);
+119        Last_3 = SUBSTR(last_name,1);
+120
+121        Address_1 = '2000 Eglinton Ave. Mississauga Ontario L5J4L0';
+122        Address_2 = '2000, Eglinton Ave., Mississauga, Ontario, L5J4L0';
+123        Num_1 = SCAN(address_1,1);
+124        Num_2 = SCAN(address_2,1,',');
+125        Street_name_1 = SCAN(address_1,2);
+126        Street_name_2 = SCAN(address_2,2,',');
+127
+128        PUT _ALL_;
+129        RUN;
+Last_name=good night Last_1=goo Last_2=g Last_3=good night Address_1=2000 Eglinton Ave. Mississauga Ontario L5J4L0
+Address_2=2000, Eglinton Ave., Mississauga, Ontario, L5J4L0 Num_1=2000 Num_2=2000 Street_name_1=Eglinton
+Street_name_2=Eglinton Ave. _ERROR_=0 _N_=1
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+130
+131
+132        * || is concatenate;
+133        DATA _ NULL_;
+134        full_name = 'Stephen Goodnight    ';
+135        name1 = TRIM(full_name) || "**";
+136        name2 = full_name || "**";
+137        New_name = TRIM(SCAN(full_name,2)) ||','|| TRIM(SCAN(full_name,1));
+138        PUT _ALL_;
+139        RUN;
+full_name=Stephen Goodnight name1=Stephen Goodnight** name2=Stephen Goodnight    ** New_name=Goodnight,Stephen _ERROR_=0
+_N_=1
+
+NOTE: The data set WORK._ has 1 observations and 4 variables.
+NOTE: The data set WORK.NULL_ has 1 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+140
+141
+142        DATA _NULL_;
+143        LENGTH text $15;
+144        FORMAT text $char15.;
+145        text = '  ab   cde  f   ';
+146        trim = '*'||TRIM(text)||'*';  * Removes space from the end;
+147        compress = '*'||COMPRESS(text)||'*'; * Removes all the spaces;
+148        strip = '*'||STRIP(text)||'*'; * Remove spaces from begining and end;
+149        PUT trim= ;
+150        PUT compress= ;
+151        PUT strip=;
+152        RUN;
+trim=*  ab   cde  f*
+compress=*abcdef*
+strip=*ab   cde  f*
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+153
+154
+155        *Dates;
+156        DATA WineRanking;
+157            INPUT company $ type $ score date MMDDYY10.;
+158        	FORMAT date MMDDYY8.;
+159            DATALINES;
+165        	;
+166        RUN;
+
+NOTE: The data set WORK.WINERANKING has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+167
+168
+169        DATA WineRanking;
+170            INFORMAT date MMDDYY10.;
+171            INPUT company $ type $ score date;
+172        	FORMAT date MMDDYY8.;
+173            DATALINES;
+179        	;
+180        RUN;
+
+NOTE: The data set WORK.WINERANKING has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+181        PROC PRINT DATA = WineRanking;
+182        VAR company type score date;
+183        RUN;
+
+NOTE: There were 5 observations read from the data set WORK.WINERANKING.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+184
+185
+186
+187        *Yearcutoff;
+188        /*
+189        specifies the first year of the 100-year span.
+190        Range: 1582-1990
+191        Default: 1920
+192        */
+193
+194        OPTIONS YEARCUTOFF = 1920; *1820;
+NOTE: Option YEARCUTOFF changed to 1920.
+195
+196
+197        DATA yearcut;
+198            INPUT company $ type $ score date MMDDYY8.;
+199        	FORMAT date MMDDYY10.;
+200            DATALINES;
+206        	;
+207        RUN;
+
+NOTE: The data set WORK.YEARCUT has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+208        PROC PRINT DATA = yearcut;
+209        RUN;
+
+NOTE: There were 5 observations read from the data set WORK.YEARCUT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+210
+211
+212        *Date in expressions;
+213        DATA expression;
+214            INPUT company $ type $ score date MMDDYY10.;
+215        	new_date = date + 10;
+216        	FORMAT date new_date MMDDYY8.;
+217            DATALINES;
+223        	;
+224        RUN;
+
+NOTE: The data set WORK.EXPRESSION has 5 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+225
+226
+227        *Date constant with "date"D;
+228        DATA _NULL_;
+229        const = "08may2018"D;
+230        FORMAT const mmddyy8.;
+231        PUT const=;
+232        RUN;
+const=05/08/18
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+233
+234
+235        *Date functions : YRDIF;
+236        DATA _NULL_;
+237        bday = "11JUN1978"D;
+238        current_age = INT (YRDIF(bday, TODAY()));
+239        PUT current_age=;
+240        RUN;
+current_age=41
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+241
+242
+243        DATA _NULL_;
+244        Age1 = INT((today()-'11JUN78'D)/365.25);
+245        Age2 = INT((today()- MDY(06,11,78))/365.25);
+246        PUT (age1 age2)(=);
+247        RUN;
+Age1=41 Age2=41
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+248
+249
+250        DATA _NULL_;
+251        today = TODAY();
+252        Y = YEAR(today);
+253        Q = QTR(today);
+254        M = MONTH(today);
+255        D = DAY(today);
+256        W = WEEKDAY(today);
+257        PUT _ALL_;
+258        RUN;
+today=21915 Y=2020 Q=1 M=1 D=1 W=4 _ERROR_=0 _N_=1
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+259
+260
+261        DATA _NULL_;
+262        dob = "11JUN1978"D;
+263        Years = INTCK('year',dob,today());
+264        Diff_Y = YEAR(TODAY())-YEAR(dob);
+265        quarters = INTCK('qtr',dob,today());
+266        months = INTCK('month',dob,today());
+267        weeks = INTCK('week',dob,today());
+268        days = INTCK('day',dob,today());
+269        PUT _ALL_;
+270        RUN;
+dob=6736 Years=42 Diff_Y=42 quarters=167 months=499 weeks=2168 days=15179 _ERROR_=0 _N_=1
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+271
+272
+273        DATA _NULL_;
+274        date1 = INTNX('month',"11JUN78"D,5,'beginning');
+275        date2 = INTNX ('day', "11JUN78"D, 250 , 'middle');
+276        PUT date1;
+277        PUT date2;
+278        PUT date1 date9.;
+279        PUT date2 date7.;
+280        RUN;
+6879
+6986
+01NOV1978
+16FEB79
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+281
+282        /* Alignments:
+283        s- same day
+284        b- beginning
+285        m- middle
+286        e- end */
+287
+288        *You can create a date constant, time constant, or
+289        datetime constant by specifying the date or time in
+290        single or double quotation marks, followed by a
+291        D (date), T (time), or DT (datetime);
+292

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_anova",
+  "source_file": "ANOVA.sas",
+  "source_blob_sha": "4e2e6d37b9cf350e83139fc1adc0b35f5f57e9f0",
+  "source_commit": "eac3c35db0b77560ab5d8942160f8c7558868193",
+  "notes": "ANOVA with Tukey MEANS on the clover and randomized-block data, run as written"
+}
